@@ -3,7 +3,7 @@ layout: post
 title: "Zimski trikovi koje svaki trkač treba da zna. "
 category: "Magareće mudrosti"
 description: "Malo magarećih mudrosti za zimske dane."
-image: "zima1.png"
+image: "/images/zima1.png"
 ---
 
 Zimsko trčanje ima posebnu draž. Sneg, tišina, prazne staze i onaj osećaj zadovoljstva kada završiš trening dok ostatak sveta sedi pored radijatora.
